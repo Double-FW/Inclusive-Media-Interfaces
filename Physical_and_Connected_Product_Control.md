@@ -71,4 +71,4 @@ Use [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Pr
 
 - [Connected TV](Connected_TV.md) covers television and connected-TV journeys and remote-specific use.
 - [Accessible Interactive Media Control](Accessible_Interactive_Media_Control.md) covers media-specific interaction requirements.
-- [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) covers general modality choice and continuity.
+- [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) covers general modality choice and continuity.

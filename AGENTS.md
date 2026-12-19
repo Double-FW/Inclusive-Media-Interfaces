@@ -62,7 +62,7 @@ Retrieve the most specific guide, then follow relevant cross-links:
 - Media-specific input flexibility, cognitive demand, feedback, control, and agency: [Accessible_Interactive_Media_Control.md](Accessible_Interactive_Media_Control.md).
 - Custom web video player controls, semantics, keyboard and assistive input, playback feedback, and review: [Accessible_Web_Video_Player_Controls.md](Accessible_Web_Video_Player_Controls.md).
 - Physical controls, shared spaces, environmental control, hardware integration, and connected-product ecosystems: [Physical_and_Connected_Product_Control.md](Physical_and_Connected_Product_Control.md).
-- General modality choice, transitions, and semantic structure: [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX).
+- General modality choice, transitions, and semantic structure: [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md).
 - Accessible media planning and production: [Accessible Film, TV and Video Content Production Management](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management).
 - Caption and subtitle authoring/delivery: [Closed Caption Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles).
 - Games-specific interaction: [Inclusive Games Design](https://github.com/Double-FW/Inclusive-Games-Design).

@@ -69,4 +69,4 @@ Use [Terminology and Principles](https://github.com/Double-FW/Terminology-and-Pr
 - [Connected TV](Connected_TV.md) covers TV setup, navigation, remote interaction, access-service discovery, spoken output, documentation, and evaluation.
 - [Accessible Web Video Player Controls](Accessible_Web_Video_Player_Controls.md) covers technical design and review of custom web video player controls.
 - [Physical and Connected Product Control](Physical_and_Connected_Product_Control.md) covers physical controls, environmental systems, hardware integration, and control ecosystems.
-- [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) covers general cross-modal principles.
+- [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) covers general cross-modal principles.
