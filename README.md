@@ -38,7 +38,7 @@ This repository concerns interface and control experiences. Accessible media pro
 
 These linked repositories were checked as public:
 
-- [Inclusive Multimodal UX](https://github.com/Double-FW/Inclusive-Multimodal-UX) owns general cross-platform modality choice, transitions, and semantic structure. This repository applies those principles to media and connected controls.
+- [Design Thinking: multimodal design (draft for review)](https://github.com/Double-FW/Design_Thinking/blob/main/methodology/multimodal-design/meaning-input-output-and-continuity.md) covers general cross-platform modality choice, transitions, and semantic structure. This repository applies those principles to media and connected controls.
 - [Accessible Film, TV and Video Content Production Management](https://github.com/Double-FW/Accessible-Film-TV-and-Video-Content-Production-Management) owns accessible media planning and production.
 - [Closed Caption Subtitles](https://github.com/Double-FW/Closed-Caption-Subtitles) owns caption/subtitle authoring and delivery. This repository covers how viewers discover and use those services through interfaces.
 - [AVMSD delivery and evidence repository](https://github.com/Double-FW/The-Audiovisual-Media-Services-Directive-AVMSD-) owns regulatory routing and evidence. It does not replace legal advice or determine applicability for a specific service.
